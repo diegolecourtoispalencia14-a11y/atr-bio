@@ -1,6 +1,6 @@
 # High-Ticket Residential Remodeling Conversion Funnel (`atr-bio`)
 
-Mobile-first conversion web app engineered as part of a private growth & paid acquisition consulting engagement (**LP & Co. // Revenue Architecture**) for a turnkey residential remodeling franchise (*Aquí Tu Remodelación — Northern Metro CDMX / Edomex*).
+Mobile-first conversion web app engineered as part of a private growth & paid acquisition consulting engagement (**LP & Co. // Revenue Architecture**) for a turnkey residential remodeling franchise (*Northern Metro Mexico City*).
 
 > **Live Portfolio & Interactive Demos:** [diego-lecourtois-portfolio.vercel.app](https://diego-lecourtois-portfolio.vercel.app)
 
@@ -12,7 +12,7 @@ High-ticket remodeling projects (`MXN $150K–$350K+` / `~$7.5K–$18K USD` aver
 
 ---
 
-## Solution Delivered (LP & Co. Consulting Engagement · Oct – Dec 2026)
+## Solution Delivered (Independent Growth Advisory Engagement)
 
 1. **Mobile Conversion Hub (`index.html` + Tailwind CSS):** Fast-loading link-in-bio web app designed to route paid and organic Instagram traffic directly into qualified WhatsApp Business consultations with clear contract/warranty positioning.
 2. **Hyperlocal Meta Ads Architecture (60/40 Split):** Separate Direct Conversion (WhatsApp) and Local Authority Traffic campaigns geo-targeted to affluent residential zip codes.
